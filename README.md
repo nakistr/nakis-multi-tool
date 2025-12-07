@@ -1,16 +1,18 @@
-# muhammednakis
+🚀 Nakis Multi-Tool
+Flutter ile geliştirilmiş, günlük işleri kolaylaştıran modern ve kullanıcı dostu bir araç setidir.
 
-A new Flutter project.
+✨ Özellikler
+🧮 Gelişmiş Hesap Makinesi: Hızlı ve hatasız matematiksel işlemler yapın.
 
-## Getting Started
+📋 Sonuç Aktarımı: Hesap makinesinde bulduğunuz sonuçları tek tuşla liste ekranına aktararak verimliliğinizi artırın.
 
-This project is a starting point for a Flutter application.
+✅ Alınacaklar Listesi: Yapılacak işlerinizi ve alışveriş listenizi kolayca yönetin (Geliştirme aşamasında).
 
-A few resources to get you started if this is your first Flutter project:
+📱 Modern UI: Flutter'ın gücüyle tasarlanmış, göze hitap eden temiz arayüz.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🛠️ Kullanılan Teknolojiler
+Framework: Flutter
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Language: Dart
+
+State Management: StatefulWidget & Navigator
